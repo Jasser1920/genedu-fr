@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,13 +12,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
-    * { 
-      box-sizing: border-box; 
-      margin: 0; 
-      padding: 0; 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
-    html, body {
+    html,
+    body {
       height: 100%;
       width: 100%;
     }
@@ -31,7 +33,7 @@
     /* ===== NAVBAR ===== */
     .navbar {
       background: linear-gradient(90deg, #1f3b5c, #2c5364);
-      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
       position: fixed;
       width: 100%;
       z-index: 1000;
@@ -58,7 +60,9 @@
       display: block;
     }
 
-    .logo:hover { transform: scale(1.03); }
+    .logo:hover {
+      transform: scale(1.03);
+    }
 
     .nav-right {
       display: flex;
@@ -69,12 +73,12 @@
     .nav-buttons {
       display: flex;
       gap: 10px;
-        
+
     }
 
     .nav-btn {
       background: transparent;
-      border: 1px solid rgba(255,255,255,0.35);
+      border: 1px solid rgba(255, 255, 255, 0.35);
       color: white;
       padding: 8px 5px;
       cursor: pointer;
@@ -94,14 +98,14 @@
 
     .nav-btn.active {
       background: #4facfe;
-      box-shadow: 0 0 10px rgba(79,172,254,0.5);
+      box-shadow: 0 0 10px rgba(79, 172, 254, 0.5);
       border: none;
     }
 
     /* Language dropdown */
     .navbar-lang {
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.35);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.35);
       color: white;
       padding: 4px 5px;
       border-radius: 10px;
@@ -123,7 +127,9 @@
       min-height: calc(100vh - 52px);
     }
 
-    .hidden { display: none !important; }
+    .hidden {
+      display: none !important;
+    }
 
     /* HOME - Image background sur tout l'écran */
     #home {
@@ -134,7 +140,7 @@
     .hero {
       height: 100%;
       width: 100%;
-      background: linear-gradient(135deg, rgba(31,59,92,0.82), rgba(44,83,100,0.82)), url('edu.jpg');
+      background: linear-gradient(135deg, rgba(31, 59, 92, 0.82), rgba(44, 83, 100, 0.82)), url('edu.jpg');
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -147,14 +153,14 @@
     .hero-content h1 {
       font-size: 80px;
       color: white;
-       background: linear-gradient(to bottom, #ffffff 60%, #d1e9ff 100%);
+      background: linear-gradient(to bottom, #ffffff 60%, #d1e9ff 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       filter: drop-shadow(4px 4px 15px rgba(0, 0, 0, 0.3));
-       text-shadow:
-          1px 1px 2px white,
-          0 0 1em blue,
-          0 0 0.2em white;
+      text-shadow:
+        1px 1px 2px white,
+        0 0 1em blue,
+        0 0 0.2em white;
     }
 
     .hero-content p {
@@ -169,7 +175,7 @@
       width: auto;
       padding: 12px 20px;
       margin-top: 15px;
-        border-radius: 10px;
+      border-radius: 10px;
     }
 
     /* Autres sections */
@@ -199,15 +205,17 @@
     }
 
     .card {
-      background: rgba(255,255,255,0.96);
+      background: rgba(255, 255, 255, 0.96);
       padding: 25px;
       border-radius: 24px;
-      border: 1px solid rgba(79,172,254,0.2);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      border: 1px solid rgba(79, 172, 254, 0.2);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
       margin-bottom: 25px;
     }
 
-    .form-group { margin-bottom: 18px; }
+    .form-group {
+      margin-bottom: 18px;
+    }
 
     label {
       display: block;
@@ -217,7 +225,9 @@
       font-size: 14px;
     }
 
-    input[type="text"], input[type="file"], select {
+    input[type="text"],
+    input[type="file"],
+    select {
       width: 100%;
       padding: 11px 15px;
       border: 2px solid #e2e8f0;
@@ -228,9 +238,10 @@
       outline: none;
     }
 
-    input:focus, select:focus {
+    input:focus,
+    select:focus {
       border-color: #4facfe;
-      box-shadow: 0 0 0 3px rgba(79,172,254,0.1);
+      box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
     }
 
     button {
@@ -250,7 +261,7 @@
     button:hover {
       opacity: 0.92;
       transform: translateY(-1px);
-      box-shadow: 0 6px 18px rgba(79,172,254,0.3);
+      box-shadow: 0 6px 18px rgba(79, 172, 254, 0.3);
     }
 
     .progress-bar {
@@ -290,9 +301,19 @@
       font-size: 14px;
     }
 
-    .choice:hover { background: #e3f2fd; }
-    .correct { background: #c8e6c9 !important; border-color: #81c784 !important; }
-    .wrong { background: #ffcdd2 !important; border-color: #e57373 !important; }
+    .choice:hover {
+      background: #e3f2fd;
+    }
+
+    .correct {
+      background: #c8e6c9 !important;
+      border-color: #81c784 !important;
+    }
+
+    .wrong {
+      background: #ffcdd2 !important;
+      border-color: #e57373 !important;
+    }
 
     .result-box {
       text-align: center;
@@ -324,9 +345,20 @@
       margin-bottom: 15px;
     }
 
-    .level-beginner { background: #4caf50; color: white; }
-    .level-intermediate { background: #ff9800; color: white; }
-    .level-advanced { background: #f44336; color: white; }
+    .level-beginner {
+      background: #4caf50;
+      color: white;
+    }
+
+    .level-intermediate {
+      background: #ff9800;
+      color: white;
+    }
+
+    .level-advanced {
+      background: #f44336;
+      color: white;
+    }
 
     .pdf-summary {
       background: #f1f5f9;
@@ -346,7 +378,7 @@
       border-radius: 22px;
       padding: 20px;
       margin-top: 20px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     }
 
     .diagram-body {
@@ -388,7 +420,11 @@
       animation: spin 0.8s linear infinite;
     }
 
-    @keyframes spin { 100% { transform: rotate(360deg); } }
+    @keyframes spin {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
 
     .alert-red {
       background: #ffebee;
@@ -399,7 +435,8 @@
       text-align: center;
       font-size: 14px;
     }
-        /* ===== DOMAIN SELECTOR ===== */
+
+    /* ===== DOMAIN SELECTOR ===== */
     .domain-overlay {
       position: fixed;
       inset: 0;
@@ -410,7 +447,7 @@
       justify-content: center;
       animation: fadeIn 0.4s ease;
     }
-    
+
     .domain-box {
       background: white;
       border-radius: 20px;
@@ -418,15 +455,22 @@
       max-width: 520px;
       width: 90%;
       text-align: center;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
       animation: slideUp 0.4s ease;
     }
-    
+
     @keyframes slideUp {
-      from { opacity:0; transform: translateY(30px); }
-      to   { opacity:1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
-    
+
     .domain-box h2 {
       font-size: 22px;
       font-weight: 900;
@@ -435,24 +479,24 @@
       -webkit-text-fill-color: transparent;
       margin-bottom: 6px;
     }
-    
+
     .domain-box p {
       font-size: 13px;
       color: #6b7d95;
       margin-bottom: 24px;
     }
-    
+
     .domain-options {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
       margin-bottom: 24px;
     }
-    
+
     .domain-option input[type="radio"] {
       display: none;
     }
-    
+
     .domain-option label {
       display: flex;
       flex-direction: column;
@@ -465,31 +509,33 @@
       transition: all 0.2s ease;
       background: #f9fbff;
     }
-    
+
     .domain-option label:hover {
       border-color: #4facfe;
       background: #e8f4ff;
     }
-    
-    .domain-option input[type="radio"]:checked + label {
+
+    .domain-option input[type="radio"]:checked+label {
       border-color: #4facfe;
       background: linear-gradient(135deg, #e8f4ff, #e0f7ff);
-      box-shadow: 0 4px 15px rgba(79,172,254,0.2);
+      box-shadow: 0 4px 15px rgba(79, 172, 254, 0.2);
     }
-    
-    .domain-icon { font-size: 28px; }
-    
+
+    .domain-icon {
+      font-size: 28px;
+    }
+
     .domain-name {
       font-size: 13px;
       font-weight: 600;
       color: #1e2d3d;
     }
-    
+
     .domain-sub {
       font-size: 11px;
       color: #6b7d95;
     }
-    
+
     .btn-confirm {
       width: 100%;
       padding: 13px;
@@ -502,16 +548,19 @@
       font-family: inherit;
       cursor: pointer;
       transition: opacity 0.2s;
-      box-shadow: 0 4px 15px rgba(79,172,254,0.3);
+      box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
     }
-    
-    .btn-confirm:hover { opacity: 0.9; }
+
+    .btn-confirm:hover {
+      opacity: 0.9;
+    }
+
     .btn-confirm:disabled {
       background: #ccc;
       cursor: not-allowed;
       box-shadow: none;
     }
-    
+
     .domain-badge {
       display: inline-flex;
       align-items: center;
@@ -527,15 +576,17 @@
       cursor: pointer;
       transition: background 0.2s;
     }
-    
-    .domain-badge:hover { background: #d0eaff; }
+
+    .domain-badge:hover {
+      background: #d0eaff;
+    }
 
     .back-btn {
       position: fixed;
       bottom: 30px;
       left: 30px;
-      background: rgba(255,255,255,0.12);
-      border: 1.5px solid rgba(255,255,255,0.25);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
       color: white;
       padding: 10px 18px;
       border-radius: 30px;
@@ -553,20 +604,40 @@
       box-shadow: none;
       background-image: none;
     }
-    
+
     .back-btn:hover {
-      background: rgba(79,172,254,0.25);
+      background: rgba(79, 172, 254, 0.25);
       border-color: #4facfe;
       opacity: 1;
     }
-      
+
     @media (max-width: 750px) {
-      .navbar { padding: 0 15px; }
-      .nav-btn { padding: 5px 12px; font-size: 11px; }
-      .navbar-lang { width: 85px; padding: 5px 8px; font-size: 10px; }
-      .hero-content h1 { font-size: 42px; }
-      .nav-right { gap: 8px; }
-      .nav-buttons { gap: 6px; }
+      .navbar {
+        padding: 0 15px;
+      }
+
+      .nav-btn {
+        padding: 5px 12px;
+        font-size: 11px;
+      }
+
+      .navbar-lang {
+        width: 85px;
+        padding: 5px 8px;
+        font-size: 10px;
+      }
+
+      .hero-content h1 {
+        font-size: 42px;
+      }
+
+      .nav-right {
+        gap: 8px;
+      }
+
+      .nav-buttons {
+        gap: 6px;
+      }
     }
   </style>
 
@@ -583,63 +654,63 @@
       }
     });
   </script>
-<base target="_blank">
+  <base target="_blank">
 </head>
 
 <body>
-    <!-- DOMAIN SELECTOR OVERLAY -->
-<div class="domain-overlay" id="domainOverlay">
-  <div class="domain-box">
-    <div style="font-size:36px; margin-bottom:10px;">🎓</div>
-    <h2>Welcome to GenEdu</h2>
-    <p>Select your field of study or teaching domain to personalize your experience</p>
+  <!-- DOMAIN SELECTOR OVERLAY -->
+  <div class="domain-overlay" id="domainOverlay">
+    <div class="domain-box">
+      <div style="font-size:36px; margin-bottom:10px;">🎓</div>
+      <h2>Welcome to GenEdu</h2>
+      <p>Select your field of study or teaching domain to personalize your experience</p>
 
-    <div class="domain-options">
+      <div class="domain-options">
 
-      <div class="domain-option">
-        <input type="radio" name="domain" id="cs" value="Computer Science / IT">
-        <label for="cs">
-          <span class="domain-icon">💻</span>
-          <span class="domain-name">Computer Science / IT</span>
-          <span class="domain-sub">Software Engineering · Cybersecurity · Cloud Computing · DevOps</span>
-        </label>
+        <div class="domain-option">
+          <input type="radio" name="domain" id="cs" value="Computer Science / IT">
+          <label for="cs">
+            <span class="domain-icon">💻</span>
+            <span class="domain-name">Computer Science / IT</span>
+            <span class="domain-sub">Software Engineering · Cybersecurity · Cloud Computing · DevOps</span>
+          </label>
+        </div>
+
+        <div class="domain-option">
+          <input type="radio" name="domain" id="math" value="Mathematics">
+          <label for="math">
+            <span class="domain-icon">📐</span>
+            <span class="domain-name">Mathematics & Statistics</span>
+            <span class="domain-sub">Discrete Math · Cryptography · Data Analysis · Probability</span>
+          </label>
+        </div>
+
+        <div class="domain-option">
+          <input type="radio" name="domain" id="science" value="Sciences">
+          <label for="science">
+            <span class="domain-icon">🔬</span>
+            <span class="domain-name">Applied Sciences</span>
+            <span class="domain-sub">Quantum Computing · Computational Bio · Robotics · Nanotechnology</span>
+          </label>
+        </div>
+
+        <div class="domain-option">
+          <input type="radio" name="domain" id="engineering" value="Engineering">
+          <label for="engineering">
+            <span class="domain-icon">⚙️</span>
+            <span class="domain-name">Systems Engineering</span>
+            <span class="domain-sub">Embedded Systems · Computer Architecture · IoT · Hardware Design</span>
+          </label>
+        </div>
+
       </div>
 
-      <div class="domain-option">
-        <input type="radio" name="domain" id="math" value="Mathematics">
-        <label for="math">
-          <span class="domain-icon">📐</span>
-          <span class="domain-name">Mathematics & Statistics</span>
-          <span class="domain-sub">Discrete Math · Cryptography · Data Analysis · Probability</span>
-        </label>
-      </div>
-
-      <div class="domain-option">
-        <input type="radio" name="domain" id="science" value="Sciences">
-        <label for="science">
-          <span class="domain-icon">🔬</span>
-          <span class="domain-name">Applied Sciences</span>
-          <span class="domain-sub">Quantum Computing · Computational Bio · Robotics · Nanotechnology</span>
-        </label>
-      </div>
-
-      <div class="domain-option">
-        <input type="radio" name="domain" id="engineering" value="Engineering">
-        <label for="engineering">
-          <span class="domain-icon">⚙️</span>
-          <span class="domain-name">Systems Engineering</span>
-          <span class="domain-sub">Embedded Systems · Computer Architecture · IoT · Hardware Design</span>
-        </label>
-      </div>
-
+      <button class="btn-confirm" id="confirmDomain" onclick="confirmDomain()" disabled>
+        Continue →
+      </button>
     </div>
-
-    <button class="btn-confirm" id="confirmDomain" onclick="confirmDomain()" disabled>
-      Continue →
-    </button>
   </div>
-</div>
-    
+
   <div class="navbar">
     <div class="nav-container">
       <img src="genedu_logo.png" alt="GenEdu" class="logo" onclick="showPage('home', null, true)" />
@@ -672,7 +743,7 @@
         </div>
       </div>
     </div>
-      
+
     <div id="quiz" class="hidden">
       <div class="container">
         <div class="section-header">
@@ -708,7 +779,9 @@
             <div class="section-title-main" style="font-size: 22px;">📈 Your Progress</div>
           </div>
           <div id="level-text" style="font-weight:700; text-align:center; margin-bottom: 10px;">Level: BEGINNER</div>
-          <div class="progress-bar"><div id="progress-fill"></div></div>
+          <div class="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -754,7 +827,7 @@
         <div id="diagram-output"></div>
       </div>
     </div>
-  
+
     <div id="evaluation" class="hidden">
       <div class="container">
         <div class="section-header">
@@ -781,7 +854,8 @@
           </div>
           <div class="form-group">
             <label>
-              <input type="checkbox" id="eval-use-rag" checked style="margin-right:8px;" /> Utiliser RAG (contexte du cours)
+              <input type="checkbox" id="eval-use-rag" checked style="margin-right:8px;" /> Utiliser RAG (contexte du
+              cours)
             </label>
           </div>
           <button onclick="runEvaluation()">🚀 Lancer l'évaluation</button>
@@ -791,10 +865,10 @@
       </div>
     </div>
 
-</div>
+  </div>
 
   <script>
-    const API_BASE_URL = "http://127.0.0.1:8000";
+    const API_BASE_URL = "https://jasser1920-genedu-api.hf.space";
     let currentQuizData = null;
     let currentPDFData = null;
     let currentDiagramData = null;
@@ -813,22 +887,22 @@
         return `<div>${getLevelBadge(level)}</div><div class="answer-box">${text.replace(/\n/g, '<br>')}</div>`;
       }
       formatted = formatted.replace(/Definition:/gi, '<br><strong>📖 Definition:</strong><br>')
-                         .replace(/\*\*Definition\*\*/gi, '<br><strong>📖 Definition:</strong><br>')
-                         .replace(/Explanation:/gi, '<br><strong>🔍 Explanation:</strong><br>')
-                         .replace(/\*\*Explanation\*\*/gi, '<br><strong>🔍 Explanation:</strong><br>')
-                         .replace(/Example:/gi, '<br><strong>💡 Example:</strong><br>')
-                         .replace(/\*\*Example\*\*/gi, '<br><strong>💡 Example:</strong><br>')
-                         .replace(/Question:/gi, '<br><strong>❓ Question:</strong><br>')
-                         .replace(/\*\*Question\*\*/gi, '<br><strong>❓ Question:</strong><br>');
+        .replace(/\*\*Definition\*\*/gi, '<br><strong>📖 Definition:</strong><br>')
+        .replace(/Explanation:/gi, '<br><strong>🔍 Explanation:</strong><br>')
+        .replace(/\*\*Explanation\*\*/gi, '<br><strong>🔍 Explanation:</strong><br>')
+        .replace(/Example:/gi, '<br><strong>💡 Example:</strong><br>')
+        .replace(/\*\*Example\*\*/gi, '<br><strong>💡 Example:</strong><br>')
+        .replace(/Question:/gi, '<br><strong>❓ Question:</strong><br>')
+        .replace(/\*\*Question\*\*/gi, '<br><strong>❓ Question:</strong><br>');
       return `<div>${getLevelBadge(level)}</div><div class="answer-box">${formatted.replace(/\n/g, '<br>')}</div>`;
     }
 
     function formatPDFSummary(text) {
       let formatted = text;
       formatted = formatted.replace(/Main Idea:/gi, '<strong>🎯 Main Idea:</strong><br>')
-                         .replace(/Key Concepts:/gi, '<br><strong>📌 Key Concepts:</strong><br>')
-                         .replace(/Important Details:/gi, '<br><strong>⚠️ Important Details:</strong><br>')
-                         .replace(/Conclusion:/gi, '<br><strong>✅ Conclusion:</strong><br>');
+        .replace(/Key Concepts:/gi, '<br><strong>📌 Key Concepts:</strong><br>')
+        .replace(/Important Details:/gi, '<br><strong>⚠️ Important Details:</strong><br>')
+        .replace(/Conclusion:/gi, '<br><strong>✅ Conclusion:</strong><br>');
       return `<div class="pdf-summary">${formatted.replace(/\n/g, '<br>')}</div>`;
     }
 
@@ -845,7 +919,7 @@
 
     async function onGlobalLanguageChange() {
       const lang = document.getElementById("globalLang").value;
-      
+
       if (currentQuizData) {
         if (currentQuizData.type === 'answer') {
           const translated = await translateText(currentQuizData.content, lang);
@@ -854,11 +928,11 @@
           // For quiz, rebuild
         }
       }
-      
+
       if (currentPDFData) {
         displayPDFContent(currentPDFData, lang);
       }
-      
+
       if (currentDiagramData) {
         displayDiagram(currentDiagramData.topic, currentDiagramData.code, currentDiagramData.explanation, lang);
       }
@@ -907,16 +981,16 @@
       try {
         const res = await fetch(`${API_BASE_URL}/ask`, {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ 
-              question, 
-              level, 
-              goal, 
-              language: lang,
-              domain: window.userDomain || "Computer Science / IT"
+          body: JSON.stringify({
+            question,
+            level,
+            goal,
+            language: lang,
+            domain: window.userDomain || "Computer Science / IT"
           })
         });
         const data = await res.json();
-        
+
         if (data.type === "quiz") {
           currentQuizData = { type: 'quiz', questions: data.questions, level: data.level };
           displayQuiz(data.questions, data.level);
@@ -935,7 +1009,7 @@
       if (level) html += `<div style="text-align:center; margin-bottom:15px;">${getLevelBadge(level)}</div>`;
       window.currentQuiz = questions;
       questions.forEach((q, i) => {
-        html += `<div class="quiz-question"><p><b>${i+1}. ${q.question}</b></p>`;
+        html += `<div class="quiz-question"><p><b>${i + 1}. ${q.question}</b></p>`;
         q.choices.forEach(choice => html += `<label class="choice"><input type="radio" name="q${i}" value="${choice}"> ${choice}</label>`);
         html += `</div>`;
       });
@@ -950,19 +1024,19 @@
         if (selected) answers.push({ question: q.question, selected: selected.value });
       });
       if (answers.length === 0) { document.getElementById("output").innerHTML = "<div class='alert-red'>⚠️ Please select an answer</div>"; return; }
-      
+
       try {
         const res = await fetch(`${API_BASE_URL}/evaluate`, {
           method: "POST", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ level: document.getElementById("quiz-level").value, answers })
         });
         const data = await res.json();
-        
+
         updateProgress(data.level);
-        
+
         let html = `<div class="result-box"><h2>📊 Performance</h2><p style="font-size:28px; font-weight:700;">${data.score}/${data.total}</p><p>${data.percentage}%</p><p>${data.feedback}</p></div>`;
         window.currentQuiz.forEach((q, i) => {
-          html += `<div class="quiz-question"><p><b>${i+1}. ${q.question}</b></p>`;
+          html += `<div class="quiz-question"><p><b>${i + 1}. ${q.question}</b></p>`;
           const userAnswer = answers.find(a => a.question === q.question);
           q.choices.forEach(choice => {
             let cls = "choice";
@@ -985,10 +1059,10 @@
       const output = document.getElementById("pdf-output");
       if (!file) { output.innerHTML = "<div class='alert-red'>⚠️ Please choose a PDF file</div>"; return; }
       output.innerHTML = `<div style="text-align:center;"><div class="loader"></div><p>⏳ Analyzing PDF...</p></div>`;
-      
+
       const formData = new FormData();
       formData.append("file", file);
-      formData.append("domain", window.userDomain || "Computer Science / IT");  
+      formData.append("domain", window.userDomain || "Computer Science / IT");
       try {
         const res = await fetch(`${API_BASE_URL}/upload-pdf`, { method: "POST", body: formData });
         const data = await res.json();
@@ -1001,11 +1075,11 @@
       const output = document.getElementById("pdf-output");
       let summary = data.summary;
       if (lang !== 'en') summary = await translateText(summary, lang);
-      
+
       let summaryHtml = formatPDFSummary(summary);
       let quizHtml = `<h2 style="margin-top:25px;">📝 Quiz from PDF</h2>`;
       data.quiz.forEach((q, i) => {
-        quizHtml += `<div class="quiz-question"><p><b>${i+1}. ${q.question}</b></p>`;
+        quizHtml += `<div class="quiz-question"><p><b>${i + 1}. ${q.question}</b></p>`;
         q.choices.forEach(choice => quizHtml += `<div class="choice" style="${choice === q.answer ? 'background:#c8e6c9; font-weight:bold;' : ''}">${choice}</div>`);
         quizHtml += `</div>`;
       });
@@ -1022,14 +1096,15 @@
       try {
         const res = await fetch(`${API_BASE_URL}/generate-diagram`, {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ 
-              prompt: q, 
-              type: document.getElementById("diagramType").value,
-              domain: window.userDomain || "Computer Science / IT"})
+          body: JSON.stringify({
+            prompt: q,
+            type: document.getElementById("diagramType").value,
+            domain: window.userDomain || "Computer Science / IT"
+          })
         });
         const data = await res.json();
         if (data.error || !data.diagram) throw new Error();
-        
+
         let explanation = data.explanation || "";
         if (!explanation || explanation.length < 60) {
           const expRes = await fetch(`${API_BASE_URL}/explain-diagram`, {
@@ -1039,7 +1114,7 @@
           const expData = await expRes.json();
           explanation = expData.explanation || "This diagram illustrates the complete workflow and architecture with all key components.";
         }
-        
+
         currentDiagramData = { topic: q, code: data.diagram, explanation: explanation };
         displayDiagram(q, data.diagram, explanation, document.getElementById("globalLang").value);
       } catch { output.innerHTML = "<div class='alert-red'>❌ Error generating diagram</div>"; }
@@ -1049,10 +1124,10 @@
       const output = document.getElementById("diagram-output");
       const clean = diagramCode.replace(/```mermaid/g, "").replace(/```/g, "").trim();
       const fixed = clean.replace(/\|\>/g, "|").replace(/--(?!>)/g, "-->");
-      
+
       let translatedExp = explanation;
       if (lang !== 'en') translatedExp = await translateText(explanation, lang);
-      
+
       output.innerHTML = `
         <div class="diagram-card">
           <h3 style="margin-bottom:15px;">📊 ${topic}</h3>
@@ -1063,10 +1138,10 @@
           </div>
         </div>
       `;
-      
+
       setTimeout(() => {
-        try { mermaid.init(undefined, document.querySelectorAll(".mermaid")); } catch(e) { console.error(e); }
-        setTimeout(() => { const svg = document.querySelector(".mermaid svg"); if(svg) panzoom(svg, { maxZoom: 5, minZoom: 0.5 }); }, 400);
+        try { mermaid.init(undefined, document.querySelectorAll(".mermaid")); } catch (e) { console.error(e); }
+        setTimeout(() => { const svg = document.querySelector(".mermaid svg"); if (svg) panzoom(svg, { maxZoom: 5, minZoom: 0.5 }); }, 400);
       }, 300);
     }
 
@@ -1082,63 +1157,63 @@
       URL.revokeObjectURL(blob);
     }
 
-     // ===== DOMAIN SELECTOR =====
+    // ===== DOMAIN SELECTOR =====
 
-// Active le bouton quand un domaine est sélectionné
-document.querySelectorAll('input[name="domain"]').forEach(radio => {
-  radio.addEventListener('change', () => {
-    document.getElementById('confirmDomain').disabled = false;
-  });
-});
+    // Active le bouton quand un domaine est sélectionné
+    document.querySelectorAll('input[name="domain"]').forEach(radio => {
+      radio.addEventListener('change', () => {
+        document.getElementById('confirmDomain').disabled = false;
+      });
+    });
 
-function confirmDomain() {
-  const selected = document.querySelector('input[name="domain"]:checked');
-  if (!selected) return;
+    function confirmDomain() {
+      const selected = document.querySelector('input[name="domain"]:checked');
+      if (!selected) return;
 
-  window.userDomain = selected.value;
+      window.userDomain = selected.value;
 
-  // Ferme l'overlay
-  const overlay = document.getElementById('domainOverlay');
-  overlay.style.opacity = '0';
-  overlay.style.transition = 'opacity 0.3s ease';
-  setTimeout(() => overlay.style.display = 'none', 300);
+      // Ferme l'overlay
+      const overlay = document.getElementById('domainOverlay');
+      overlay.style.opacity = '0';
+      overlay.style.transition = 'opacity 0.3s ease';
+      setTimeout(() => overlay.style.display = 'none', 300);
 
-  // Affiche le bouton retour
-  document.getElementById('backBtn').style.display = 'flex';
+      // Affiche le bouton retour
+      document.getElementById('backBtn').style.display = 'flex';
 
-  // Update placeholders
-  updatePlaceholders(window.userDomain);
-}
+      // Update placeholders
+      updatePlaceholders(window.userDomain);
+    }
 
-function getDomainIcon(domain) {
-  const icons = {
-    'Computer Science / IT': '💻',
-    'Mathematics': '📐',
-    'Sciences': '🔬',
-    'Engineering': '⚙️'
-  };
-  return icons[domain] || '🎓';
-}
+    function getDomainIcon(domain) {
+      const icons = {
+        'Computer Science / IT': '💻',
+        'Mathematics': '📐',
+        'Sciences': '🔬',
+        'Engineering': '⚙️'
+      };
+      return icons[domain] || '🎓';
+    }
 
-function updatePlaceholders(domain) {
-  const examples = {
-    'Computer Science / IT': 'e.g. What is a neural network?',
-    'Mathematics':           'e.g. What is a derivative?',
-    'Sciences':              'e.g. What is the Bohr model?',
-    'Engineering':           'e.g. What is Ohm\'s law?'
-  };
-  const qInput = document.getElementById('quiz-question');
-  const dInput = document.getElementById('diagram-question');
-  if (qInput) qInput.placeholder = examples[domain] || 'Ask anything...';
-  if (dInput) dInput.placeholder = `Diagram topic in ${domain}...`;
-} 
-function reopenDomains() {
-  const overlay = document.getElementById('domainOverlay');
-  overlay.style.display = 'flex';
-  overlay.style.opacity = '1';
-  document.getElementById('backBtn').style.display = 'none';
-}
-  
+    function updatePlaceholders(domain) {
+      const examples = {
+        'Computer Science / IT': 'e.g. What is a neural network?',
+        'Mathematics': 'e.g. What is a derivative?',
+        'Sciences': 'e.g. What is the Bohr model?',
+        'Engineering': 'e.g. What is Ohm\'s law?'
+      };
+      const qInput = document.getElementById('quiz-question');
+      const dInput = document.getElementById('diagram-question');
+      if (qInput) qInput.placeholder = examples[domain] || 'Ask anything...';
+      if (dInput) dInput.placeholder = `Diagram topic in ${domain}...`;
+    }
+    function reopenDomains() {
+      const overlay = document.getElementById('domainOverlay');
+      overlay.style.display = 'flex';
+      overlay.style.opacity = '1';
+      document.getElementById('backBtn').style.display = 'none';
+    }
+
     // EVALUATION AUTOMATIQUE - Version simplifiee
     async function runEvaluation() {
       var question = document.getElementById("eval-question").value.trim();
@@ -1261,8 +1336,9 @@ function reopenDomains() {
     }
 
   </script>
-<button class="back-btn" id="backBtn" style="display:none" onclick="reopenDomains()">
-  ← Change Domain
-</button>
+  <button class="back-btn" id="backBtn" style="display:none" onclick="reopenDomains()">
+    ← Change Domain
+  </button>
 </body>
+
 </html>
