@@ -1,0 +1,24 @@
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts (use Git LFS or regenerate)
+Backend/artifacts/*.npy
+Backend/artifacts/*.index
+Backend/artifacts/*.pkl
+
+# Temp files
+Backend/temp.pdf
+Backend/.ipynb_checkpoints/temp-checkpoint.pdf
+
+# Frontend checkpoints
+frontend/.ipynb_checkpoints/

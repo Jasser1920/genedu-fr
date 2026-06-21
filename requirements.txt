@@ -1,0 +1,29 @@
+# === Serveur & API ===
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# === LLM ===
+groq
+
+# === Langage ===
+langdetect
+
+# === PDF ===
+PyPDF2
+
+# === RAG & Embeddings ===
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+networkx
+
+# === NLP ===
+spacy
+
+# === NOUVEAU: Évaluation automatique ===
+rouge-score
+bert-score
+nltk
